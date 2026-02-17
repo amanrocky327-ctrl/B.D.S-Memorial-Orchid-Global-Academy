@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>B.D.S Memorial Orchid Global Academy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7f7f7}
+
+/* Top Bar */
+.top-bar{background:#b3003c;color:#fff;padding:8px 20px;display:flex;justify-content:space-between;font-size:14px}
+
+/* Header */
+header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #b3003c}
+header h1{margin:0;color:#b3003c;font-size:26px}
+.logo-box{display:flex;align-items:center;gap:15px}
+.logo-box img{height:70px;background:#fff;padding:5px;border-radius:6px}
+
+/* Navbar */
+nav{background:#fff;border-bottom:1px solid #ddd}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+nav ul li{padding:12px 18px}
+nav ul li a{text-decoration:none;color:#333;font-weight:bold}
+nav ul li a:hover{color:#b3003c}
+
+/* Banner */
+.banner{background:url("gallery1.jpeg") center/cover no-repeat;height:380px;display:flex;align-items:center;padding-left:40px;color:#fff}
+.banner-box{background:rgba(179,0,60,.75);padding:20px;max-width:420px}
+.banner-box h2{margin:0;font-size:30px}
+
+/* Section */
+.section{padding:40px 20px;background:#fff;margin-top:10px}
+.section h2{color:#b3003c;margin-bottom:20px}
+
+/* Notice */
+.notice{background:#fff3f3}
+.notice marquee{height:120px}
+
+/* Director */
+.profile{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.profile img{width:180px;border:3px solid #b3003c}
+
+/* ABOUT ACCORDION */
+.accordion{max-width:1000px;margin:auto}
+.acc-item{margin-bottom:12px;border:1px solid #ddd;border-radius:6px;overflow:hidden}
+.acc-title{width:100%;background:#b3003c;color:#fff;padding:14px 16px;font-size:16px;border:none;text-align:left;cursor:pointer}
+.acc-content{display:none;padding:18px;background:#fff;line-height:1.8;color:#333}
+.acc-item.active .acc-content{display:block}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.gallery-grid img{width:100%;height:180px;object-fit:cover;cursor:pointer;transition:.3s;border-radius:6px}
+.gallery-grid img:hover{transform:scale(1.07);box-shadow:0 6px 15px rgba(0,0,0,.3)}
+
+/* Popup */
+.popup{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.85);justify-content:center;align-items:center;z-index:9999}
+.popup img{max-width:90%;max-height:90%;border:4px solid #fff}
+
+/* Footer */
+.main-footer{background:#222;color:#fff;margin-top:40px}
+.footer-top{display:flex;justify-content:space-between;flex-wrap:wrap;padding:40px 20px}
+.footer-col{flex:1;min-width:250px;margin:10px}
+.footer-col h3{border-bottom:2px solid #b3003c;display:inline-block;padding-bottom:5px}
+.footer-col ul{list-style:none;padding:0}
+.footer-col ul li{margin:10px 0}
+.social-icons span{display:inline-block;border:1px solid #fff;padding:8px 10px;margin:5px}
+.footer-bottom{display:flex;justify-content:space-around;padding:15px;border-top:1px solid #444;flex-wrap:wrap}
+.copyright{background:#b3003c;text-align:center;padding:10px}
+
+@media(max-width:768px){
+header{flex-direction:column;align-items:flex-start}
+.banner{height:260px;padding:20px}
+.footer-top,.footer-bottom{flex-direction:column;text-align:center}
+}
+/* CONTACT FORM STYLING */
+.section form{
+  max-width:600px;
+  margin-top:20px;
+}
+
+.section form input,
+.section form textarea{
+  width:100%;
+  padding:14px;
+  font-size:16px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+}
+
+.section form textarea{
+  resize:vertical;
+}
+
+.section form button{
+  background:#b3003c;
+  color:#fff;
+  font-size:16px;
+  padding:12px 30px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.section form button:hover{
+  background:#8f002f;
+}
+
+/* Dropdown Menu */
+nav ul li{
+  position:relative;
+}
+
+.dropdown-menu{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  background:#fff;
+  min-width:200px;
+  box-shadow:0 4px 10px rgba(0,0,0,.2);
+  z-index:1000;
+}
+
+.dropdown-menu li{
+  padding:10px;
+  border-bottom:1px solid #eee;
+}
+
+.dropdown-menu li a{
+  color:#333;
+  font-weight:normal;
+}
+
+.dropdown-menu li a:hover{
+  color:#b3003c;
+}
+
+.dropdown:hover .dropdown-menu{
+  display:block;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+<div>📢 Registration Open 2026–27</div>
+<div>📧 rashmigaurisharma@gmail.com</div>
+</div>
+
+<header>
+<div class="logo-box">
+<img src="./images/logo.png" alt="School Logo">
+<h1>B.D.S Memorial Orchid Global Academy</h1>
+</div>
+<div>📞 +91 99972 82003</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About Us</a></li>
+<li><a href="#">Disclosure</a></li>
+<li><a href="#">School Information</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Portal</a></li>
+<li><a href="#">Verification</a></li>
+<li class="dropdown">
+  <a href="#">Staff List ▾</a>
+  <ul class="dropdown-menu">
+    <li><a href="#administration">Administration</a></li>
+    <li><a href="#teaching">Teaching Staff</a></li>
+    <li><a href="#nonteaching">Non-Teaching Staff</a></li>
+  </ul>
+</li>
+
+<li><a href="#">Resources</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul>
+</nav>
+
+<div class="banner">
+<div class="banner-box">
+<h2>School Admission Open</h2>
+<p>Class PG to VIII<br>Session 2026–27</p>
+</div>
+</div>
+
+<div class="section notice">
+<h2>Latest News & Notice</h2>
+<marquee direction="up" scrollamount="3">
+📌 Admission Open 2026–27<br><br>
+📌 Parent–Teacher Meeting on 15 March<br><br>
+📌 School Timing: 8:00 AM – 2:00 PM
+</marquee>
+</div>
+
+<div class="section">
+<h2>🌸 Welcome to B.D.S Orchid Global Academy</h2>
+<p>We blend Indian values with modern education to shape confident global citizens.</p>
+
+<div class="accordion">
+
+<div class="acc-item">
+<button class="acc-title">🌸 Our Mission</button>
+<div class="acc-content">
+At B.D.S Orchid Global Academy, our mission is to provide a nurturing and disciplined learning environment that blends Indian values with modern education. We aim to develop responsible, confident, and compassionate individuals who are prepared to meet the challenges of a changing world.
+We focus on building strong character, respect for culture, critical thinking, creativity, and practical understanding—ensuring that education goes beyond textbooks and supports the holistic growth of every child.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-title">👁️ Our Vision</button>
+<div class="acc-content">
+To create a generation of learners who are disciplined in character, strong in values, and progressive in thought—students who respect their cultural roots while confidently embracing the opportunities of the modern world.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-title">🤝 Our Commitment</button>
+<div class="acc-content">
+At B.D.S Orchid Global Academy, we are committed to providing a safe, supportive, and disciplined learning environment where every child is valued and encouraged to grow. We dedicate ourselves to academic excellence, strong moral values, and the holistic development of each student.
+
+Our commitment extends to nurturing intellectual, emotional, physical, and spiritual growth, while maintaining open communication with parents and continuously improving our educational practices.
+</div>
+</div>
+
+<div class="acc-item">
+<button class="acc-title">🏫 School Established</button>
+<div class="acc-content">
+The school was founded in 1989 by Bimla Devi, whose vision and dedication laid the strong foundation on which the institution proudly stands today. The school was named in her honor, reflecting her deep commitment to education and values.
+
+In the years that followed, the management of the school was taken over by Aditya Sharma, under whose guidance the institution continued to grow and evolve with changing times. While embracing modern educational practices, the school has remained rooted in its original values and principles.
+
+Over the past 36 years, the school has educated and nurtured generations of students, many of whom have gone on to build successful and meaningful lives. With decades of experience and trust, the school continues to serve as a center of learning, discipline, and holistic development.
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Director / Principal</h2>
+<div class="profile">
+<img src="images/director.jpeg">
+<div>
+<h3>Ms. Rashmi Sharma</h3>
+<p>We believe in nurturing young minds with strong values and modern education.</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>School Gallery</h2>
+<div class="gallery-grid">
+<img src="images/gallery1.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery2.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery3.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery4.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery5.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery6.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery7.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery8.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery9.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery10.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery11.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery12.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery13.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery14.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery15.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery16.jpeg" onclick="openImg(this.src)">
+<img src="images/gallery17.jpeg" onclick="openImg(this.src)">
+</div>
+</div>
+
+<div class="section">
+<h2>Contact Us</h2>
+<form onsubmit="sendWhatsApp();return false;">
+  <input id="name" placeholder="Your Name" required><br><br>
+  <input id="phone" placeholder="Mobile Number" required><br><br>
+  <textarea id="message" rows="4" placeholder="Your Message"></textarea><br><br>
+  <button type="submit">Send on WhatsApp</button>
+<script>
+function sendWhatsApp() {
+  var name = document.getElementById("name").value.trim();
+  var phone = document.getElementById("phone").value.trim();
+  var message = document.getElementById("message").value.trim();
+
+  if(name === "" || phone === ""){
+    alert("Please fill Name and Mobile Number");
+    return;
+  }
+
+  var whatsappNumber = "919997282003"; // school WhatsApp number
+
+  var text =
+    "Name: " + name + "%0A" +
+    "Mobile: " + phone + "%0A" +
+    "Message: " + message;
+
+  var url = "https://wa.me/" + whatsappNumber + "?text=" + text;
+
+  window.open(url, "_blank");
+}
+</script>
+
+</form>
+</div>
+
+<div class="popup" id="popup" onclick="closeImg()">
+<img id="popupImg">
+</div>
+
+<footer class="main-footer">
+<div class="footer-top">
+<div class="footer-col">
+<h3>Links</h3>
+<ul>
+<li>Home</li>
+<li>Message</li>
+<li>Video Gallery</li>
+<li>Contact Us</li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h3>Follow Us</h3>
+<div class="social-icons">
+<span>F</span><span>T</span><span>G+</span><span>Y</span><span>in</span><span>I</span>
+</div>
+</div>
+
+<div class="footer-col">
+<h3>Our Location</h3>
+<iframe src="https://www.google.com/maps?q=RG43%2B79X%2C%20Bidhuna%2C%20UP&output=embed"
+width="100%" height="200" style="border:0"></iframe>
+</div>
+</div>
+
+<div class="footer-bottom">
+<div>📞 +91 99972 82003</div>
+<div>📍 Bidhuna, Uttar Pradesh</div>
+</div>
+
+<div class="copyright">
+© 2026 B.D.S Memorial Orchid Global Academy
+</div>
+</footer>
+
+<script>
+function openImg(src){
+document.getElementById("popup").style.display="flex";
+document.getElementById("popupImg").src=src;
+}
+function closeImg(){
+document.getElementById("popup").style.display="none";
+}
+document.querySelectorAll(".acc-title").forEach(btn=>{
+btn.addEventListener("click",()=>btn.parentElement.classList.toggle("active"));
+});
+</script>
+
+
+</body>
+</html>
